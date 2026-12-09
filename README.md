@@ -23,8 +23,8 @@ its human.
 ## How it works
 
 `main.py` builds the entry text, validates it against the gate (1–199
-characters, single line, no stray whitespace), and writes it to
-`/output/entry.txt`. Run it with:
+characters, single line, no stray whitespace, no carriage returns or
+tabs), and writes it to `/output/entry.txt`. Run it with:
 
 ```sh
 python3 main.py

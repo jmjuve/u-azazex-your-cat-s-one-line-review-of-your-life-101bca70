@@ -20,8 +20,8 @@ def main() -> None:
     text = ENTRY.strip()
     if not 1 <= len(text) <= 199:
         raise ValueError(f"entry must be 1-199 chars, got {len(text)}")
-    if "\n" in text:
-        raise ValueError("entry must be a single line")
+    if "\n" in text or "\r" in text or "\t" in text:
+        raise ValueError("entry must be a single line with no control characters")
     if text != text.strip() or "  " in text:
         raise ValueError("entry must not start/end with whitespace or hold a double space")
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))

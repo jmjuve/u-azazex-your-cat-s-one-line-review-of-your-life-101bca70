@@ -4,9 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/jmjuve/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard)
 [![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/jmjuve/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
 
-The one-line review a cat would write about its human's life choices,
-in the cat's own voice — for the
-[make.fun bounty](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70).
+The cat gives five stars to the lap, then passes judgment on everything else: the career, the hours, and the money. A whole working day is spent affording a box the cat already sleeps in, and the evening is spent scrolling instead of petting — a performance review no human manager would dare to deliver.
 
 ## Entry
 
@@ -14,24 +12,9 @@ in the cat's own voice — for the
 
 (141 characters — gate is 1–199, one line.)
 
-The cat gives credit where it is due (the lap is five stars) and then
-passes judgment on the career, the hours and the money: a whole working
-day spent affording a box the cat already sleeps in, and the evening
-spent scrolling instead of petting the one creature who actually loves
-its human.
-
 ## How it works
 
-`main.py` builds the entry text, validates it against the gate (1–199
-characters, single line, no stray whitespace, no carriage returns or
-tabs), and writes it to `/output/entry.txt`. Run it with:
-
-```sh
-python3 main.py
-```
-
-Deterministic — the same output on every run. Python 3, standard
-library only, no network.
+Run `python3 main.py`. It checks the line against the gate (1–199 characters, one line, no stray whitespace), then writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR` / `$OUTPUT_DIR` when set, falling back to a local `out/` folder), followed by a single trailing newline. The script also prints the entry and its character count so you can see at a glance that the gate passed. Deterministic, standard library only, no network.
 
 ## License
 
